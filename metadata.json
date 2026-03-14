@@ -1,0 +1,7 @@
+{
+  "name": "022 Auto Worx",
+  "description": "Professional vehicle detailing and car wash company website with AI chatbot.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

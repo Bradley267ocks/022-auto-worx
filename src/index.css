@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #115E3B; /* Green */
+  --color-primary-dark: #0A3622; /* Dark Green */
+  --color-gold: #D4AF37; /* Metallic Gold */
+  --color-gold-light: #F1C40F; /* Bright Gold */
+  --color-bg-light: #F8FAF9;
+  --color-text-dark: #1A202C;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-light text-text-dark font-sans antialiased selection:bg-gold selection:text-primary-dark;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-tight;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-primary hover:bg-primary-dark transition-colors duration-200 shadow-sm hover:shadow-md;
+  }
+  
+  .btn-gold {
+    @apply inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-primary-dark bg-gold hover:bg-gold-light transition-colors duration-200 shadow-sm hover:shadow-md;
+  }
+  
+  .btn-outline {
+    @apply inline-flex items-center justify-center px-6 py-3 border-2 border-primary text-base font-medium rounded-md text-primary bg-transparent hover:bg-primary hover:text-white transition-colors duration-200;
+  }
+}
+
+/* Custom scrollbar for chatbot */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 20px;
+}
